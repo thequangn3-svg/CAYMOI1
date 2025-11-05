@@ -1,0 +1,401 @@
+<ThingDefs><List>
+	<ThingDef Type="Plant" Name="YCTreeBase" Parent="PlantBase">
+	<TexPath>res/Sprs/scene_TemperateForest_plant/scene_yangshu001</TexPath>
+	<Desc>Desc.</Desc>
+	<SelectAble>1</SelectAble>
+	<FilthLeaving></FilthLeaving>
+	<CastShadow>1</CastShadow>
+	<ShadowSize>
+		<x>0.5</x>
+		<y>3</y>
+	</ShadowSize>
+	<Beauty>4</Beauty>
+	<UseHitPoints>1</UseHitPoints>
+	<MaxHitPoints>300</MaxHitPoints>
+	<BlockLight>1</BlockLight>
+	<ColliderKind>Across</ColliderKind>
+	<Rate>3</Rate>	
+	<Collider>
+		<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+		<Data>
+		[3]
+		</Data>
+	</Collider>
+	<ElementKind>Mu</ElementKind>
+	
+	<Flammability>
+		<BurningPoint>240</BurningPoint>
+	</Flammability>
+	<Plant Kind="HighPlant">
+		<WildClusterSizeRangemin>8</WildClusterSizeRangemin>
+		<WildClusterSizeRangemax>24</WildClusterSizeRangemax>
+		<WildClusterRadius>6</WildClusterRadius>
+		
+		<RipedTexPath></RipedTexPath>
+		<HarvestedTexPath>res/Sprs/scene_TemperateForest_plant/scene_yangshu003</HarvestedTexPath>
+		<LeaflessTexPath>res/Sprs/scene_TemperateForest_plant/scene_yangshu004</LeaflessTexPath>   
+		<VisualSizeMin>0.1</VisualSizeMin>
+		<VisualSizeMax>0.65</VisualSizeMax>	
+		
+		<SowWork>50</SowWork>
+		<SowRenderTags>Tree</SowRenderTags>
+		
+		<LifespanFraction>5000</LifespanFraction>
+		<GrowDays>130</GrowDays>
+		<ReproduceRadius>0</ReproduceRadius>
+		
+		<WitherAble>1</WitherAble>
+		
+		<TempMin>0</TempMin>
+		<TempMax>50</TempMax>
+		<FertilityMin>0.6</FertilityMin>
+		<FertilityMax>2</FertilityMax>
+		<GrowGlowMin>20</GrowGlowMin>
+		<GrowGlowMax>200</GrowGlowMax>	
+	</Plant>
+	<Harvest>
+		<HarvestWork>50</HarvestWork> 
+		<DropWork>300</DropWork>   	
+		<HarvestValueMin>0.8</HarvestValueMin>  
+		<LogValueMin>0.6</LogValueMin>
+		<HarvestFailable>1</HarvestFailable>  
+		<HarvestTag>
+			<li>Cut</li>
+		</HarvestTag> 
+		
+		<DropItems>
+			<li>
+				<ThingDef>Item_Wood</ThingDef>
+				<Count>10</Count>
+			</li>
+		</DropItems>  
+		
+		<HighDropItems>
+			<li>
+				<ThingDef>Item_LingWood</ThingDef>
+				<Count>1</Count>
+			</li>
+			<li>
+				<ThingDef>Item_LingWood</ThingDef>
+				<Count>1</Count>
+				<Rate>0.25</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_LingWood</ThingDef>
+				<Count>1</Count>
+				<Rate>0.25</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_LingWood</ThingDef>
+				<Count>1</Count>
+				<Rate>0.25</Rate>
+			</li>
+		</HighDropItems>  
+	</Harvest>
+	<Ling>
+		<AddionLing>0</AddionLing>
+		<AddionRadius>1</AddionRadius>
+		<AddionFailing>0</AddionFailing>
+		<AddionFailRadius>0</AddionFailRadius>
+		
+		<Attenuation>0.03</Attenuation>
+		<Absorption>0.2</Absorption>
+		<Accommodate>4</Accommodate>
+	</Ling>
+	<Element>
+		<Kind>Mu</Kind>
+		<Value>3</Value>         
+		<Radius>2</Radius>
+		<Failing>0.8</Failing>
+		<FailRadius>0</FailRadius>
+	</Element>
+	</ThingDef>	
+	
+
+	<ThingDef Type="Plant" Name="TreeJSLM" Parent="YCTreeBase">
+	<ThingName>Kim ti linh thụ</ThingName>
+	<TexPath>Spr/plant/TreeJSLMZCYC.png</TexPath>
+	<Desc>Cắm rễ ở linh khí nồng đậm chỗ tơ vàng linh mộc thụ, thành thục khi cành khô sẽ rơi xuống một bộ phận tơ vàng linh mộc, dật tán linh khí đem cố kết thành thạch。</Desc>
+	<Beauty>8</Beauty>
+	<Rate>6</Rate>	
+	<Plant>
+		<RipedTexPath></RipedTexPath>
+		<HarvestedTexPath>res/Sprs/scene_TemperateForest_plant/scene_songshu003</HarvestedTexPath>
+		<LeaflessTexPath>Spr/plant/JinSiLingMuKuYC.png</LeaflessTexPath>   
+		<GlowTexPath></GlowTexPath>	
+		<SnowedTexPath></SnowedTexPath>
+		<VisualSizeMin>0.4</VisualSizeMin>
+		<VisualSizeMax>0.8</VisualSizeMax>
+		<LifespanFraction>20000</LifespanFraction>
+		<GrowDays>60</GrowDays>
+		<HarvestDays>18</HarvestDays>	
+        <WitherAble>0</WitherAble>		
+		<LingMin>100</LingMin>
+		<LingMax>500</LingMax>
+		<SnowRenderData>
+			<x>2.6</x>
+			<y>4.1</y>
+			<z>2</z>
+		</SnowRenderData>
+	</Plant>
+	
+	<Harvest>  
+	   
+		<HarvestTag>
+			<li>Cut</li>
+			<li>StandCollection</li>
+		</HarvestTag> 
+		<DropItems>
+		    <li>
+				<ThingDef>Item_HardWood</ThingDef>
+				<Count>20</Count>
+			</li>
+			<li>
+				<ThingDef>Item_HardWood</ThingDef>
+				<Count>5</Count>
+				<Rate>0.85</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_LingWood</ThingDef>
+				<Count>5</Count>
+				<Rate>0.15</Rate>
+			</li>
+			
+		</DropItems>
+		
+		<HarvestItems>
+			<li>
+				<ThingDef>Item_HardWood</ThingDef>
+				<Count>5</Count>
+			</li>
+			<li>
+				<ThingDef>Item_HardWood</ThingDef>
+				<Count>1</Count>
+				<Rate>0.45</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_HardWood</ThingDef>
+				<Count>2</Count>
+				<Rate>0.25</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_HardWood</ThingDef>
+				<Count>3</Count>
+				<Rate>0.2</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_HardWood</ThingDef>
+				<Count>4</Count>
+				<Rate>0.1</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_LingStone</ThingDef>
+				<Count>25</Count>
+			</li>
+			<li>
+				<ThingDef>Item_LingStone</ThingDef>
+				<Count>4</Count>
+				<Rate>0.25</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_LingStone</ThingDef>
+				<Count>3</Count>
+				<Rate>0.4</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_LingStone</ThingDef>
+				<Count>2</Count>
+				<Rate>0.15</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_LingStone</ThingDef>
+				<Count>1</Count>
+				<Rate>0.2</Rate>
+			</li>
+		</HarvestItems>
+	</Harvest>
+	
+	<Ling>
+		<AddionLing>15</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>300</Accommodate>
+	</Ling>
+	<Element>
+		<Kind>Mu</Kind>
+		<Value>10</Value>         
+		<Radius>5</Radius>
+		<Failing>0.9</Failing>
+		<FailRadius>3</FailRadius>
+	</Element>
+	</ThingDef>	
+
+	<ThingDef Type="Plant" Name="TreeWTSMYC" Parent="TreeGinkgo">
+	<ThingName>Ngô đồng thần mộc thụ</ThingName>
+	<TexPath>Spr/plant/TreeWTSMPCYC.png</TexPath>
+	<Desc>Sinh trưởng ở linh địa, niên đại xa xăm ngô đồng đại thụ, thật lớn thả tràn đầy linh khí. Quá một đoạn thời gian liền có ngô đồng thần mộc từ trên cây rơi xuống, tràn đầy linh khí sẽ cố kết thành linh thạch。</Desc>
+	<Beauty>36</Beauty>
+	<Rate>11</Rate>	
+	<MaxHitPoints>2100</MaxHitPoints>
+	<Plant>
+		<RipedTexPath></RipedTexPath>
+		<HarvestedTexPath></HarvestedTexPath>
+		<LeaflessTexPath>Spr/plant/TreeWTSMkYC.png</LeaflessTexPath> 
+		<GlowTexPath></GlowTexPath>	 
+		<SnowedTexPath></SnowedTexPath>
+		<VisualSizeMin>0.2</VisualSizeMin>
+		<VisualSizeMax>1.0</VisualSizeMax>
+		<LifespanFraction>20000</LifespanFraction>
+		<GrowDays>72</GrowDays>
+		<HarvestDays>24</HarvestDays>
+		<WitherAble>0</WitherAble>
+		<LingMin>200</LingMin>
+		<LingMax>500</LingMax>
+		
+		<SnowRenderData>
+			<x>2.16</x>
+			<y>3.95</y>
+			<z>2</z>
+		</SnowRenderData>
+	</Plant>
+	
+	<Harvest>  
+		<HarvestWork>120</HarvestWork> 
+		<DropWork>650</DropWork>   	
+		
+		<HarvestTag>
+			<li>Cut</li>
+			<li>StandCollection</li>
+		</HarvestTag> 
+		
+		<HarvestItems>
+			<li>
+				<ThingDef>Item_ParasolWood</ThingDef>
+				<Count>25</Count>
+			</li>
+			<li>
+			    <ThingDef>Item_ParasolWood</ThingDef>
+				<Count>5</Count>
+				<Rate>0.1</Rate>
+			</li>
+			<li>
+			    <ThingDef>Item_ParasolWood</ThingDef>
+				<Count>4</Count>
+				<Rate>0.1</Rate>
+			</li>
+			<li>
+			    <ThingDef>Item_ParasolWood</ThingDef>
+				<Count>3</Count>
+				<Rate>0.2</Rate>
+			</li>
+			<li>
+			    <ThingDef>Item_ParasolWood</ThingDef>
+				<Count>2</Count>
+				<Rate>0.25</Rate>
+			</li>
+			<li>
+			    <ThingDef>Item_ParasolWood</ThingDef>
+				<Count>1</Count>
+				<Rate>0.35</Rate>
+			</li>
+			   
+			<li>
+				<ThingDef>Item_LingStone</ThingDef>
+				<Count>150</Count>
+			</li>
+			<li>
+				<ThingDef>Item_LingStone</ThingDef>
+				<Count>150</Count>
+				<Rate>0.1</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_LingStone</ThingDef>
+				<Count>100</Count>
+				<Rate>0.3</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_LingStone</ThingDef>
+				<Count>50</Count>
+				<Rate>0.6</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_LingStone</ThingDef>
+				<Count>5</Count>
+				<Rate>0.5</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_LingStone</ThingDef>
+				<Count>4</Count>
+				<Rate>0.5</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_LingStone</ThingDef>
+				<Count>3</Count>
+				<Rate>0.5</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_LingStone</ThingDef>
+				<Count>2</Count>
+				<Rate>0.5</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_LingStone</ThingDef>
+				<Count>1</Count>
+				<Rate>0.5</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_LingCrystal</ThingDef>
+				<Count>2</Count>
+				<Rate>0.1</Rate>
+			</li>
+			
+		</HarvestItems>
+		
+		<DropItems>
+			<li>
+				<ThingDef>Item_LingWood</ThingDef>
+				<Count>120</Count>
+			</li>
+			<li>
+				<ThingDef>Item_ParasolWood</ThingDef>
+				<Count>40</Count>
+			</li>
+			<li>
+				<ThingDef>Item_ParasolWood</ThingDef>
+				<Count>6</Count>
+				<Rate>0.5</Rate>
+			</li>
+		</DropItems> 
+	</Harvest>
+	<Ling>
+		<AddionLing>90</AddionLing>
+		<AddionRadius>5</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>2</AddionFailRadius>
+		
+		<Attenuation>0.05</Attenuation>
+		<Absorption>0.4</Absorption>
+		<Accommodate>1000</Accommodate>
+	</Ling>
+	<Element>
+		<Kind>Mu</Kind>
+		<Value>12</Value>         
+		<Radius>5</Radius>
+		<Failing>0.9</Failing>
+		<FailRadius>2</FailRadius>
+	</Element>
+	<Light>
+		<Value>15</Value>
+		<Failing>0.6</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>1</Radius>
+		<Color>00FF00FF</Color>
+	</Light>
+	</ThingDef>	
+	
+	
+</List></ThingDefs>

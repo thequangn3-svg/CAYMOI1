@@ -1,0 +1,149 @@
+<ThingDefs><List>
+	
+	
+	
+	
+	<ThingDef Type="Plant" Name="YiZhongRaspberryYC" Parent="PlantBase">
+	
+	
+	<ThingName>Dị chủng linh tiên quả</ThingName>
+	
+	<TexPath>res/Sprs/scene_TemperateForest_plant/scene_gaomojiangguo_a</TexPath>
+	<Desc>Long tiên quả dị chủng, sản lượng cao, thích ứng với mọi loại thời tiết với thời gian sinh trưởng là 30 thiên và thời gian ra quả 15 thiên, Ăn vào trong vòng 6 canh giờ không cảm thấy đói.</Desc>
+	
+	<SelectAble>1</SelectAble>
+	<Beauty>10</Beauty>
+	<Rate>7</Rate>	
+	
+	<UseHitPoints>0</UseHitPoints>
+	<MaxHitPoints>150</MaxHitPoints>
+	
+	<Plant>
+		<PlantLayer>PlantLow</PlantLayer>
+		<WildClusterSizeRangemin>10</WildClusterSizeRangemin>
+		<WildClusterSizeRangemax>10</WildClusterSizeRangemax>
+		<WildClusterRadius>10</WildClusterRadius>
+		
+		<RipedTexPath>res/Sprs/scene_TemperateForest_plant/scene_gaomojiangguo_b</RipedTexPath>
+		<HarvestedTexPath></HarvestedTexPath>
+		<LeaflessTexPath></LeaflessTexPath>   
+		<SnowedTexPath></SnowedTexPath>
+		
+		<VisualSizeMin>0.6</VisualSizeMin>
+		<VisualSizeMax>1</VisualSizeMax>		
+		<SowRenderTags>plant</SowRenderTags>
+		<TempMin>-500</TempMin>
+		<TempMax>500</TempMax>
+		<LifespanFraction>90</LifespanFraction>
+		<GrowDays>30</GrowDays>
+		<HarvestDays>15</HarvestDays>
+		<ReproduceRadius>3</ReproduceRadius>	
+		<SnowRenderData>
+			<x>2.65</x>
+			<y>3.55</y>
+			<z>2</z>
+		</SnowRenderData>
+	</Plant>
+	<Harvest>
+		<HarvestWork>25</HarvestWork> 
+		<DropWork>25</DropWork> 			
+		<HarvestValueMin>0.8</HarvestValueMin>  
+		<HarvestFailable>0</HarvestFailable>  
+		    
+		<HarvestTag>
+			<li>SquatCollection</li>
+		</HarvestTag> 
+		
+		<HarvestItems>
+			<li>
+				<ThingDef>Item_Fruit</ThingDef>
+				<Count>10</Count>
+			</li>
+			<li>
+				<ThingDef>Item_Fruit</ThingDef>
+				<Count>10</Count>
+				<Rate>0.25</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_Fruit</ThingDef>
+				<Count>10</Count>
+				<Rate>0.25</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_Fruit</ThingDef>
+				<Count>5</Count>
+				<Rate>0.1</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_Fruit</ThingDef>
+				<Count>4</Count>
+				<Rate>0.15</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_Fruit</ThingDef>
+				<Count>3</Count>
+				<Rate>0.2</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_Fruit</ThingDef>
+				<Count>2</Count>
+				<Rate>0.25</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_Fruit</ThingDef>
+				<Count>1</Count>
+				<Rate>0.3</Rate>
+			</li>
+			
+			<li>
+				<ThingDef>Item_LingStone</ThingDef>
+				<Count>5</Count>
+			</li>
+			<li>
+				<ThingDef>Item_LingStone</ThingDef>
+				<Count>5</Count>
+				<Rate>0.1</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_LingStone</ThingDef>
+				<Count>4</Count>
+				<Rate>0.15</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_LingStone</ThingDef>
+				<Count>3</Count>
+				<Rate>0.2</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_LingStone</ThingDef>
+				<Count>2</Count>
+				<Rate>0.25</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_LingStone</ThingDef>
+				<Count>1</Count>
+				<Rate>0.3</Rate>
+			</li>
+		</HarvestItems>
+	</Harvest>
+	<Light>
+		<Value>15</Value>
+		<Failing>0.8</Failing>
+		<FailRadius>0</FailRadius>
+		<Radius>1</Radius>
+		<Color>FFCF00FF</Color>
+	</Light>
+	<Ling>
+		<AddionLing>10</AddionLing>
+		<AddionRadius>3</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0.1</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>200</Accommodate>
+	</Ling>
+	</ThingDef>	
+	
+	
+</List></ThingDefs>
